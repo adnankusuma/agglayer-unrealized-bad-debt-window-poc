@@ -1,0 +1,16 @@
+[profile.default]
+src = "src"
+out = "out"
+test = "test"
+script = "no-scripts"
+solc = "0.8.29"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 833
+via_ir = true
+remappings = ["@ozfull/contracts/=lib/oz-full/contracts/", "forge-std/=lib/forge-std/src/", "@openzeppelin/contracts/=dependencies/@openzeppelin-contracts-5.1.0/","@openzeppelin-contracts/=dependencies/@openzeppelin-contracts-5.1.0/","@openzeppelin-contracts-upgradeable/=dependencies/@openzeppelin-contracts-upgradeable-5.1.0/","@openzeppelin-contracts-5.1.0/=dependencies/@openzeppelin-contracts-5.1.0/","@openzeppelin-contracts-upgradeable-5.1.0/=dependencies/@openzeppelin-contracts-upgradeable-5.1.0/"]
+
+[invariant]
+runs = 256
+depth = 48
+fail_on_revert = false
